@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationTestSuite" parallel="tests" thread-count="2">
+
+    <test name="ChromeTests">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="execution.type" value="remote"/>
+        <classes>
+            <class name="com.automation.runner.TestRunner"/>
+        </classes>
+    </test>
+
+    <test name="FirefoxTests">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="execution.type" value="remote"/>
+        <classes>
+            <class name="com.automation.runner.ParallelRunner"/>
+        </classes>
+    </test>
+
+   <!-- <test name="EdgeTests">
+        <parameter name="browser" value="edge"/>
+        <parameter name="execution.type" value="remote"/>
+        <classes>
+            <class name="com.automation.runner.TestRunner"/>
+        </classes>
+    </test>-->
+
+</suite>
